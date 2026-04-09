@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account – 1500 Scorecard</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 32px 28px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    h1 { font-size: 1.6rem; color: #c0392b; margin-bottom: 8px; }
+    .subtitle { color: #666; font-size: 0.95rem; margin-bottom: 28px; }
+    h2 { font-size: 1.1rem; margin: 24px 0 10px; }
+    p { line-height: 1.6; font-size: 0.95rem; margin-bottom: 10px; }
+    ol, ul { padding-left: 20px; line-height: 1.8; font-size: 0.95rem; }
+    .step-box {
+      background: #fef9f9;
+      border: 1px solid #f5c6cb;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 12px 0 20px;
+    }
+    .step-box ol { margin: 8px 0 0; }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin: 12px 0 20px;
+    }
+    .data-table th, .data-table td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid #eee;
+    }
+    .data-table th { background: #f9f9f9; font-weight: 600; }
+    .deleted { color: #c0392b; }
+    .retained { color: #888; }
+    .badge-deleted {
+      display: inline-block;
+      background: #fde8e8;
+      color: #c0392b;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .badge-kept {
+      display: inline-block;
+      background: #f0f0f0;
+      color: #666;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 0.8rem;
+    }
+    .contact-box {
+      background: #f0f7ff;
+      border: 1px solid #bee3f8;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-top: 24px;
+    }
+    .contact-box a { color: #2b6cb0; }
+    footer { margin-top: 32px; font-size: 0.8rem; color: #aaa; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Delete Your Account</h1>
+    <p class="subtitle">1500 Scorecard &mdash; developed by r25barrett</p>
+
+    <p>
+      You can delete your account and all associated data directly inside the
+      <strong>1500 Scorecard</strong> app, or by submitting a written request
+      (see below).
+    </p>
+
+    <h2>How to delete your account in the app</h2>
+    <div class="step-box">
+      <ol>
+        <li>Open the <strong>1500 Scorecard</strong> app.</li>
+        <li>Tap the <strong>Account</strong> icon (top-right of the home screen).</li>
+        <li>Scroll to the <strong>Danger Zone</strong> section at the bottom of the page.</li>
+        <li>Tap <strong>Delete Account</strong>.</li>
+        <li>Confirm by tapping <strong>Delete My Account</strong> in the dialog.</li>
+        <li>
+          If you signed in with Google, you will be prompted to sign in with
+          Google once more to verify your identity.
+        </li>
+      </ol>
+    </div>
+
+    <h2>What data is deleted</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Location</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Display name &amp; profile</td>
+          <td>Firebase (cloud)</td>
+          <td><span class="badge-deleted">Deleted immediately</span></td>
+        </tr>
+        <tr>
+          <td>Game history &amp; statistics</td>
+          <td>Firebase (cloud)</td>
+          <td><span class="badge-deleted">Deleted immediately</span></td>
+        </tr>
+        <tr>
+          <td>Firebase authentication account</td>
+          <td>Firebase Auth</td>
+          <td><span class="badge-deleted">Deleted immediately</span></td>
+        </tr>
+        <tr>
+          <td>Local app data (games, players, settings)</td>
+          <td>Device only</td>
+          <td><span class="badge-deleted">Cleared immediately</span></td>
+        </tr>
+        <tr>
+          <td>Multiplayer game records (shared)</td>
+          <td>Firebase (cloud)</td>
+          <td><span class="badge-kept">Retained (shared with other players)</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      Multiplayer game records are shared amongst all players who participated in
+      those games. Your name may appear as a player in those records but your
+      personal account and statistics are fully deleted.
+    </p>
+
+    <h2>No retention period</h2>
+    <p>
+      Personal account data (profile, stats, and login credentials) is deleted
+      immediately upon confirmation. There is no retention period. This action
+      is permanent and cannot be undone.
+    </p>
+
+    <h2>Alternatively, request deletion by email</h2>
+    <p>
+      If you are unable to access the app, you may email a deletion request
+      directly. Include your display name and the email address associated with
+      your account so we can locate and remove your data manually.
+    </p>
+
+    <div class="contact-box">
+      <strong>Contact:</strong>
+      <!-- Replace the address below with your actual support email -->
+      <a href="mailto:support@example.com">support@example.com</a>
+      <br />
+      <small>We will process manual deletion requests within 30 days.</small>
+    </div>
+
+    <footer>
+      &copy; 2026 1500 Scorecard &mdash; r25barrett
+    </footer>
+  </div>
+</body>
+</html>
